@@ -2,7 +2,7 @@
   "achieved": 4.65,
   "achievedPercent": 0.775,
   "benchmarkValue": 23.0769230769231,
-  "lastUpdated": "2026-12-05T02:45:01.5917736Z",
+  "lastUpdated": "2026-12-05T03:45:01.8576657Z",
   "progressPercent": 0,
   "remaining": 595.35,
   "remainingPercent": 99.225,
@@ -10,12 +10,12 @@
   "salesTillDate": 4.65,
   "target": 600,
   "vsPM": {
-    "pct": -81.969755719271,
-    "value": 25.79
+    "pct": -87.7146631439894,
+    "value": 37.85
   },
   "vsPY": {
-    "pct": -88.5014836795252,
-    "value": 40.44
+    "pct": -95.5387124628226,
+    "value": 104.23
   },
   "zone": "Kalleppuram"
 }

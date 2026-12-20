@@ -2,7 +2,7 @@
   "achieved": 195.82,
   "achievedPercent": 32.6366666666667,
   "benchmarkValue": 161.538461538462,
-  "lastUpdated": "2026-12-20T02:45:01.1339737Z",
+  "lastUpdated": "2026-12-20T03:45:01.9423977Z",
   "progressPercent": 0,
   "remaining": 404.18,
   "remainingPercent": 67.3633333333333,
@@ -14,8 +14,8 @@
     "value": 240.27
   },
   "vsPY": {
-    "pct": 33.4832992501704,
-    "value": 146.7
+    "pct": 4.59352633265676,
+    "value": 187.22
   },
   "zone": "Kalleppuram"
 }

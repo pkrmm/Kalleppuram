@@ -2,7 +2,7 @@
   "achieved": 297.78,
   "achievedPercent": 49.63,
   "benchmarkValue": 230.769230769231,
-  "lastUpdated": "2026-12-29T00:45:01.6894082Z",
+  "lastUpdated": "2026-12-29T01:45:01.4992831Z",
   "progressPercent": 0,
   "remaining": 302.22,
   "remainingPercent": 50.37,
@@ -10,7 +10,7 @@
   "salesTillDate": 297.78,
   "target": 600,
   "vsPM": {
-    "pct": -1.50823576106372,
+    "pct": -1.5082357610637,
     "value": 302.34
   },
   "vsPY": {
